@@ -105,8 +105,8 @@ fn void test_hex_e_is_not_an_exponent() @test
 
 fn void test_compile_time_keywords_08() @test
 {
-	Token[] toks = lex_all("$Typeof $Typefrom $feat $feature $reflect $embed $expand $typeof $sizeof");
-	TokenType[] want = { CT_TYPEOF, CT_TYPEFROM, CT_FEAT, CT_FEATURE, CT_REFLECT, CT_EMBED, CT_EXPAND, CT_IDENT, CT_IDENT };
+	Token[] toks = lex_all("$Typeof $Typefrom $feat $featdef $feature $reflect $embed $expand $typeof $sizeof");
+	TokenType[] want = { CT_TYPEOF, CT_TYPEFROM, CT_FEAT, CT_FEATDEF, CT_FEATURE, CT_REFLECT, CT_EMBED, CT_EXPAND, CT_IDENT, CT_IDENT };
 	foreach (i, t : want) assert(toks[i].type == t, "token %d: got %s", i, toks[i].type);
 }
 

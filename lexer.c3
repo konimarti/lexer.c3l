@@ -53,7 +53,7 @@ enum TokenType : ushort
 	// Compile time keywords (C3 0.8)
 	CT_ASSERT, CT_CASE, CT_DEFAULT, CT_DEFINED, CT_ECHO, CT_ELSE, CT_EMBED,
 	CT_ENDFOR, CT_ENDFOREACH, CT_ENDIF, CT_ENDSWITCH, CT_ERROR, CT_EVAL,
-	CT_EXEC, CT_EXPAND, CT_FEAT, CT_FEATURE, CT_FOR, CT_FOREACH, CT_IF,
+	CT_EXEC, CT_EXPAND, CT_FEAT, CT_FEATDEF, CT_FEATURE, CT_FOR, CT_FOREACH, CT_IF,
 	CT_INCLUDE, CT_REFLECT, CT_STRINGIFY, CT_SWITCH, CT_TYPEFROM, CT_TYPEOF,
 	CT_VAARG,
 
@@ -782,6 +782,7 @@ fn TokenType Lexer.lex_compile_time(&self)
 		case "$exec":       return CT_EXEC;
 		case "$expand":     return CT_EXPAND;
 		case "$feat":       return CT_FEAT;
+		case "$featdef":    return CT_FEATDEF;
 		case "$feature":    return CT_FEATURE;
 		case "$for":        return CT_FOR;
 		case "$foreach":    return CT_FOREACH;

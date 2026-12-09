@@ -314,6 +314,7 @@ fn String token_to_string(Token tok, bool doc_mode = false)
 	case CT_EMBED: return tok.text;
 	case CT_EXPAND: return tok.text;
 	case CT_FEAT: return tok.text;
+	case CT_FEATDEF: return tok.text;
 	case CT_REFLECT: return tok.text;
 	case EOL: return "<EOL>";
 	case EOF: return "EOF";
